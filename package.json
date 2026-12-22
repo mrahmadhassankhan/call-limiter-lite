@@ -1,5 +1,5 @@
 {
-  "name": "ratelimit-lite",
+  "name": "call-limiter-lite",
   "version": "1.0.0",
   "description": "Token-bucket rate limiter and concurrency limiter for async calls, built for API quotas. Zero dependencies.",
   "type": "module",
@@ -11,8 +11,8 @@
   "keywords": ["rate-limit","throttle","token-bucket","concurrency","queue","llm","openai","api","ai"],
   "author": "Ahmad Hassan Khan",
   "license": "MIT",
-  "repository": { "type": "git", "url": "git+https://github.com/mrahmadhassankhan/ratelimit-lite.git" },
-  "homepage": "https://github.com/mrahmadhassankhan/ratelimit-lite#readme",
-  "bugs": { "url": "https://github.com/mrahmadhassankhan/ratelimit-lite/issues" },
+  "repository": { "type": "git", "url": "git+https://github.com/mrahmadhassankhan/call-limiter-lite.git" },
+  "homepage": "https://github.com/mrahmadhassankhan/call-limiter-lite#readme",
+  "bugs": { "url": "https://github.com/mrahmadhassankhan/call-limiter-lite/issues" },
   "engines": { "node": ">=18" }
 }
