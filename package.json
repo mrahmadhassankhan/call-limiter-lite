@@ -1,0 +1,18 @@
+{
+  "name": "ratelimit-lite",
+  "version": "1.0.0",
+  "description": "Token-bucket rate limiter and concurrency limiter for async calls, built for API quotas. Zero dependencies.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/t.test.js" },
+  "keywords": ["rate-limit","throttle","token-bucket","concurrency","queue","llm","openai","api","ai"],
+  "author": "Ahmad Hassan Khan",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/mrahmadhassankhan/ratelimit-lite.git" },
+  "homepage": "https://github.com/mrahmadhassankhan/ratelimit-lite#readme",
+  "bugs": { "url": "https://github.com/mrahmadhassankhan/ratelimit-lite/issues" },
+  "engines": { "node": ">=18" }
+}
